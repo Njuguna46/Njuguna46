@@ -1,80 +1,81 @@
-# Hi, I'm Fredrick Njuguna 👋
+<div align="center">
 
-**Computer Science student · Aspiring software developer · Kenya 🇰🇪**
+# Fredrick Njuguna
 
-I build useful technology for real-world needs — turning ideas into working
-software while growing my craft in web development and programming.
+**Computer Science Student · Aspiring Software Developer · Kenya 🇰🇪**
 
----
+*Thoughtful technology. Practical solutions.*
 
-## 🧭 About me
+[Portfolio](https://fredrick-builds.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/njuguna-fredrick-2991bb452) · [Email](mailto:mainafred313@gmail.com)
 
-- 🎓 Studying **Computer Science** — learning by building real projects
-- 💻 Working with **PHP, Python, JavaScript, HTML & CSS**
-- 🗄️ Moving data around with **JSON**, versioning everything with **Git & GitHub**
-- 🧠 Interested in **software development, web technologies & algorithms**
-- 🎯 Goal: keep learning, take on meaningful technical challenges, and build
-  reliable solutions that make a difference
+</div>
 
 ---
 
-## 🛠️ Tech stack
+## 👋 Who I am
 
-**Languages**
+I'm a Computer Science student with a hands-on approach to learning — I build
+projects to understand how software really works. I work with PHP, Python,
+JavaScript, HTML and CSS, use JSON to move data around, and rely on Git and
+GitHub to version and share my work.
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+My goal is to keep learning, take on meaningful technical challenges, and
+build reliable solutions that make a difference.
 
-**Web**
+---
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+## 🧰 What I work with
 
-**Tools & workflow**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-**Computer science**
-
-`Problem solving` · `Algorithms` · `Data structures` · `Clean code`
+| Area | Tools |
+|------|-------|
+| **Programming** | PHP · Python · JavaScript |
+| **Web** | HTML · CSS |
+| **Data formats** | JSON |
+| **Version control** | Git · GitHub |
+| **Computer science** | Problem solving · Algorithms · Data structures |
 
 ---
 
 ## 🚀 Featured project
 
-### [Lance Outreach Map](https://njuguna46.github.io/lance-outreach-map/)
-An outreach mapping project — built to help plan and track outreach work.
+### Lance Outreach Map
+An outreach mapping project built to help plan and track outreach work.
 
-🔗 **Live demo:** https://njuguna46.github.io/lance-outreach-map/
-📦 **Source:** https://github.com/Njuguna46/lance-outreach-map
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-↗-0b1220?style=for-the-badge)](https://njuguna46.github.io/lance-outreach-map/)
+[![Source Code](https://img.shields.io/badge/Source%20Code-↗-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Njuguna46/lance-outreach-map)
 
 > More projects coming soon.
 
 ---
 
-## 📊 GitHub stats
+## 📈 GitHub at a glance
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Njuguna46&show_icons=true&hide_border=true&count_private=true" alt="Fredrick's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Njuguna46&layout=compact&hide_border=true" alt="Top languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Njuguna46&show_icons=true&hide_border=true&count_private=true" height="160" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Njuguna46&layout=compact&hide_border=true" height="160" alt="Top languages" />
 </p>
 
 ---
 
-## 📫 Connect with me
+## 🎓 Education
 
-- 📧 **Email:** [mainafred313@gmail.com](mailto:mainafred313@gmail.com)
-- 💼 **LinkedIn:** [njuguna-fredrick-2991bb452](https://www.linkedin.com/in/njuguna-fredrick-2991bb452)
-- 🌐 **Portfolio:** [fredrick-njuguna-portfolio](https://Njuguna46.github.io/fredrick-njuguna-portfolio/)
-- 🐙 **GitHub:** [@Njuguna46](https://github.com/Njuguna46)
+**Bachelor's Degree in Computer Science** — *in progress*
+Building a strong foundation in computer science while pursuing practical
+interests in software development, web technologies and problem solving.
 
 ---
 
-<p align="center">
-  <em>Thoughtful technology. Practical solutions.</em><br />
-  <sub>Learning by building · Kenya</sub>
-</p>
+## 📬 Get in touch
+
+- **Portfolio:** [fredrick-builds.vercel.app](https://fredrick-builds.vercel.app/)
+- **Email:** [mainafred313@gmail.com](mailto:mainafred313@gmail.com)
+- **LinkedIn:** [njuguna-fredrick-2991bb452](https://www.linkedin.com/in/njuguna-fredrick-2991bb452)
+- **GitHub:** [@Njuguna46](https://github.com/Njuguna46)
+
+---
+
+<div align="center">
+
+*Learning by building · Kenya*
+
+</div>
